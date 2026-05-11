@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "fruits": "Noix & Fruits secs",
+    "olives": "Olives & Antipasti",
+    "tapenades": "Tapenades & Crèmes",
+    "contact": "Contact"
+  },
+  "common": {
+    "brand": "Almarafoods",
+    "wholesale": "Wholesale",
+    "orderTwoMin": "Commander en 2 min",
+    "orderNow": "Commander maintenant",
+    "prepareOrder": "Préparer ma commande",
+    "fastProof": "La majorité de nos clients commandent en moins de 2 minutes",
+    "deliveryFast": "Livraison rapide en Belgique",
+    "freeDelivery": "À partir de 100€ livraison offerte",
+    "supplier": "Fournisseur professionnel de noix, fruits secs, olives et antipasti",
+    "viewProduct": "Voir la fiche produit",
+    "productSheet": "Fiche produit",
+    "closeSheet": "Fermer la fiche",
+    "showMore": "Afficher plus de produits",
+    "showLess": "Afficher moins",
+    "backToRange": "Retour à la gamme",
+    "whatsapp": "WhatsApp",
+    "bestPricesLead": "Nous offrons les meilleurs prix !",
+    "bestPricesText": "Contactez-nous pour découvrir les prix et les formats.",
+    "bestPrices": "Nous offrons les meilleurs prix ! Contactez-nous pour découvrir les prix et les formats."
+  },
+  "contact": {
+    "eyebrow": "Commande rapide",
+    "title": "Commander en 2 min",
+    "intro": "Vous êtes restaurateur, traiteur, épicier ou grossiste ? Indiquez les produits souhaités et votre besoin. Nous confirmons rapidement votre commande.",
+    "name": "Nom complet",
+    "company": "Société",
+    "email": "Adresse email",
+    "phone": "Téléphone / WhatsApp",
+    "message": "Message",
+    "submit": "Envoyer ma commande",
+    "success": "Votre demande de commande a bien été envoyée.",
+    "error": "Impossible d'envoyer la commande pour le moment. Essayez WhatsApp ou réessayez plus tard.",
+    "required": "Ce champ est obligatoire.",
+    "invalidEmail": "Adresse email invalide.",
+    "placeholders": {
+      "name": "Jean Dupont",
+      "company": "Restaurant Le Midi",
+      "email": "jean@restaurant.be",
+      "phone": "+32 493 41 90 43",
+      "message": "Précisez les Produits souhaités et votre besoin ici"
+    }
+  },
+  "footer": {
+    "description": "Fournisseur B2B de noix, fruits secs, olives, antipasti et spécialités méditerranéennes pour les professionnels en Belgique.",
+    "navigation": "Navigation",
+    "legal": "Légal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
+    "mentions": "Mentions légales",
+    "cookies": "Cookies",
+    "rights": "Tous droits réservés."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "fruits": "Noten & Gedroogd Fruit",
+    "olives": "Olijven & Antipasti",
+    "tapenades": "Tapenades & Crèmes",
+    "contact": "Contact"
+  },
+  "common": {
+    "brand": "Almarafoods",
+    "wholesale": "Wholesale",
+    "orderTwoMin": "Bestellen in 2 min",
+    "orderNow": "Nu bestellen",
+    "prepareOrder": "Mijn bestelling voorbereiden",
+    "fastProof": "De meeste klanten bestellen in minder dan 2 minuten",
+    "deliveryFast": "Snelle levering in België",
+    "freeDelivery": "Gratis levering vanaf 100€",
+    "supplier": "Professionele leverancier van noten, gedroogd fruit, olijven en antipasti",
+    "viewProduct": "Productfiche bekijken",
+    "productSheet": "Productfiche",
+    "closeSheet": "Fiche sluiten",
+    "showMore": "Meer producten tonen",
+    "showLess": "Minder tonen",
+    "backToRange": "Terug naar assortiment",
+    "whatsapp": "WhatsApp",
+    "bestPricesLead": "Wij bieden de beste prijzen!",
+    "bestPricesText": "Contacteer ons om de prijzen en formaten te ontdekken.",
+    "bestPrices": "Wij bieden de beste prijzen! Contacteer ons om de prijzen en formaten te ontdekken."
+  },
+  "contact": {
+    "eyebrow": "Snelle bestelling",
+    "title": "Bestellen in 2 min",
+    "intro": "Bent u restauranthouder, traiteur, kruidenier of groothandelaar? Geef de gewenste producten en uw behoefte door. Wij bevestigen uw bestelling snel.",
+    "name": "Volledige naam",
+    "company": "Bedrijf",
+    "email": "E-mailadres",
+    "phone": "Telefoon / WhatsApp",
+    "message": "Bericht",
+    "submit": "Mijn bestelling versturen",
+    "success": "Uw bestelvraag is goed verzonden.",
+    "error": "De bestelling kan momenteel niet worden verzonden. Probeer WhatsApp of probeer later opnieuw.",
+    "required": "Dit veld is verplicht.",
+    "invalidEmail": "Ongeldig e-mailadres.",
+    "placeholders": {
+      "name": "Jan Peeters",
+      "company": "Restaurant Le Midi",
+      "email": "jan@restaurant.be",
+      "phone": "+32 493 41 90 43",
+      "message": "Vermeld hier de gewenste producten en uw behoefte"
+    }
+  },
+  "footer": {
+    "description": "B2B-leverancier van noten, gedroogd fruit, olijven, antipasti en mediterrane specialiteiten voor professionals in België.",
+    "rights": "Alle rechten voorbehouden.",
+    "navigation": "Navigatie",
+    "legal": "Juridisch",
+    "privacy": "Privacybeleid",
+    "terms": "Algemene voorwaarden",
+    "mentions": "Juridische vermeldingen",
+    "cookies": "Cookies"
+  }
+}
